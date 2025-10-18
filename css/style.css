@@ -58,11 +58,11 @@ ul {
     font-family: "Ubuntu", sans-serif;
     position: fixed;
     top: 0;
-    padding-block: 25px;
+    padding-block: 20px;
     z-index: 9999;
 }
 
-.navright-row h2{
+.navbar h2{
     float: left;
     width: 30%;
     padding-left: 10px;
@@ -84,7 +84,7 @@ ul {
     width: 45%;
     position: relative;
     font-size: 18px;
-    margin-top: 5px;
+    /* margin-top: 5px; */
     float: right;
 }
 
